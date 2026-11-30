@@ -152,7 +152,7 @@
                 "open_issues": 3,
                 "owner": "drpredict",
                 "repo": "DeepDR_Plus",
-                "stars": 55,
+                "stars": 54,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:27:07.094Z"
@@ -848,7 +848,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:11:24.764Z",
+    "last_updated": "2026-11-30T02:44:24.297Z",
     "original_repository_info": {
       "archived": false,
       "description": "Papers and Public Datasets for Diabetic Retinopathy Detection",

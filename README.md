@@ -72,7 +72,7 @@ If you have any problems, suggestions or improvements, please submit the issue o
 
 * A deep learning system for predicting time to progression of diabetic retinopathy
   [\[pdf\]](https://www.nature.com/articles/s41591-023-02702-z)
-  [\[code\]](https://github.com/drpredict/DeepDR_Plus) ⭐ 55 | 🐛 3 | 🌐 Python | 📅 2023-09-20
+  [\[code\]](https://github.com/drpredict/DeepDR_Plus) ⭐ 54 | 🐛 3 | 🌐 Python | 📅 2023-09-20
   * Ling Dai, Bin Sheng, Tingli Chen, Qiang Wu, Ruhan Liu, et al. *Nature Medicine*
 
 * RetiGen: A Framework for Generalized Retinal Diagnosis Using Multi-View Fundus Images
@@ -452,4 +452,4 @@ If you have any problems, suggestions or improvements, please submit the issue o
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
